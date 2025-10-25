@@ -30,5 +30,5 @@ This project is designed as a starting point for creating a full-featured blog s
 
 ### 1. Clone the repository
 ```bash
-git clone <repo-url>
+git clone https://github.com/shobhnath123/blog.git
 cd blog-node-with-mysql-main
